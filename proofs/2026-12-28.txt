@@ -1,0 +1,4 @@
+Edock News public record, 2026-12-28
+chain lines: 373
+newest line sha256: d4ffa33ea1477d2249181c7c1b646014549c45be8197eeda35e0b716d6f6bd23
+commit: 308b3d1a2fc0cecefe524c344d12682ec6b7a7e7
